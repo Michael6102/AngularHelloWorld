@@ -1,4 +1,28 @@
-# HelloWorldApp
+# Image Workspace App
+
+A modern, feature-rich image workspace application built with Angular 13, inspired by Frappe's clean design principles.
+
+## Features
+
+### 🖼️ Image Management
+- **Grid & List Views**: Toggle between grid and list view modes
+- **Image Upload**: Drag & drop or click to upload multiple images
+- **Image Viewer**: Full-screen image viewer with navigation
+- **Search**: Real-time search through your image library
+- **Delete**: Easy image deletion with confirmation
+
+### 🎨 Modern UI/UX
+- Clean, minimal design inspired by Frappe
+- Smooth animations and transitions
+- Responsive design for all screen sizes
+- Keyboard shortcuts (Arrow keys, Esc)
+- Loading states and empty states
+
+### 💾 Data Persistence
+- Images stored in browser localStorage
+- Automatic saving after uploads and deletions
+
+## Getting Started
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 13.2.5.
 
