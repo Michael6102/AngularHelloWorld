@@ -1,1 +1,14 @@
-/* You can add global styles to this file, and also import other style files */
+/* Global resets for the landing permit workspace */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #eff2ff;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  color: #1f2957;
+}
+
+body {
+  min-height: 100vh;
+}
